@@ -90,7 +90,7 @@ the approval list, so a human applies this.
 
 ### 3. Supply-chain settings in `pnpm-workspace.yaml`, pinned by a test
 
-pnpm (this repo: 12.14.0) defaults, per [pnpm-resolution] and [pnpm-build]:
+pnpm (this repo: 12.23.0) defaults, per [pnpm-resolution] and [pnpm-build]:
 
 - `minimumReleaseAge` defaults to 1440 minutes, but the built-in default is
   **non-strict**: pnpm falls back to a too-new version when nothing older
