@@ -1,7 +1,8 @@
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 
-import ts from "typescript";
+// TS 7 ships no JS compiler API; the AST walk uses TS 6 under an alias.
+import ts from "typescript-api";
 import { describe, expect, it } from "vite-plus/test";
 
 // Every route handler in src/app (Next.js serves route.ts from any folder) checks auth

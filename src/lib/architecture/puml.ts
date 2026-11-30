@@ -2,9 +2,9 @@
 // `component [x]` declarations and `[a] --> [b]` edges. Upgrade to a real
 // parser if the diagram grows.
 
-export type PumlEdge = { from: string; to: string };
+type PumlEdge = { from: string; to: string };
 
-export type PumlDiagram = { nodes: string[]; edges: PumlEdge[] };
+type PumlDiagram = { nodes: string[]; edges: PumlEdge[] };
 
 export const parsePuml = (puml: string): PumlDiagram => {
   const nodes: string[] = [];

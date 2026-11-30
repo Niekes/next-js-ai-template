@@ -1,7 +1,8 @@
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 
-import ts from "typescript";
+// TS 7 ships no JS compiler API; the AST walk uses TS 6 under an alias.
+import ts from "typescript-api";
 
 const ROOTS = ["src", "scripts"];
 

@@ -112,6 +112,7 @@
         "permissive-cors",
         "postmessage-wildcard-origin",
         "prototype-pollution",
+        "react-router-open-redirect",
         "redos-regex",
         "resource-amplification",
         "route-send-file",
