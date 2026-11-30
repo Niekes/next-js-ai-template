@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 
-// TS 7 ships no JS compiler API; the AST walk uses TS 6 under an alias.
+// shortcut: TS 7 ships no JS compiler API, so this AST walk uses TS 6 (typescript-api); move to TS 7 once it ships a stable JS API.
 import ts from "typescript-api";
 import { describe, expect, it } from "vite-plus/test";
 
