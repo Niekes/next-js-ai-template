@@ -29,19 +29,14 @@ npx skills@latest add <owner/repo> -s <skill> -a codex -a claude-code -y
 npx skills@latest update -p
 ```
 
-The one first-party skill, `customize-template`, is not vendored: it lives
-directly in `.claude/skills/` and is edited like any other file.
-
-`/setup-matt-pocock-skills` has already been run and its output committed:
-issues live in GitHub Issues ([docs/agents/issue-tracker.md](agents/issue-tracker.md)),
+The one first-party skill, `setup-project`, is not vendored: it lives
+directly in `.claude/skills/` and is edited like any other file. It extends
+`/setup-matt-pocock-skills`, whose output is already committed: issues live
+in GitHub Issues ([docs/agents/issue-tracker.md](agents/issue-tracker.md)),
 and the domain docs are single-context ([docs/agents/domain.md](agents/domain.md)).
-Run it again only to switch trackers. `/to-spec` and `/to-tickets` apply
-the `ready-for-agent` label. A repo made from this template needs that
-label once:
-
-```bash
-gh label create ready-for-agent --description "Ready for an agent to implement"
-```
+Run `/setup-matt-pocock-skills` again only to switch trackers.
+`/to-spec` and `/to-tickets` apply the `ready-for-agent` label;
+`/setup-project` creates it once in a repo made from this template.
 
 ## Flow
 

@@ -58,12 +58,22 @@ breaks them ([ADR 0001](docs/adr/0001-deterministic-gates-advisory-ai-layer.md))
 Tailwind 4 + shadcn · TanStack Query · zod · Drizzle + Postgres · Better Auth
 (email + password, admin role) · Vite+ (Oxlint, Oxfmt, Vitest) · Fallow.
 
-> **Using this as your own project?** Click **Use this template**, then
-> after `make setup`, run
-> `/customize-template` in Claude Code. It renames the project, makes you the
-> owner, removes the template's star and sponsor links and, if you want,
-> deletes the notes example. Not using Claude Code? Follow the steps in
-> [`.claude/skills/customize-template/SKILL.md`](.claude/skills/customize-template/SKILL.md#steps)
+> **Using this as your own project?** Click **Use this template**, run
+> `make setup`, then run **`/setup-project`** in Claude Code. That is the only
+> setup step: it includes `/setup-matt-pocock-skills`, so do not run that one
+> separately. It renames the project, makes you the owner, removes the
+> template's star and sponsor links and configures the engineering skills.
+>
+> It asks a few questions. The recommended answers:
+>
+> - **Name, title, description, owner and repo**: yours
+> - **Funding**: delete `.github/FUNDING.yml` unless you have GitHub Sponsors
+> - **Notes example**: keep it until your first feature exists, then delete it
+> - **Issue tracker**: GitHub Issues
+> - **Domain docs**: single-context (one `GLOSSARY.md` plus `docs/adr/`)
+>
+> Not using Claude Code? Follow the steps in
+> [`.claude/skills/setup-project/SKILL.md`](.claude/skills/setup-project/SKILL.md#steps)
 > by hand.
 
 ## Quick start

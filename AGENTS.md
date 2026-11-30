@@ -85,8 +85,9 @@ Vendored in `.agents/skills/` (linked from `.claude/skills/`): `grilling`,
 tickets, implement) is in [docs/workflow.md](docs/workflow.md#flow).
 
 First-party, in `.claude/skills/` (not vendored, edit freely):
-`customize-template`, which turns this template into the user's own project
-by following the checklist in its `SKILL.md`.
+`setup-project`, which turns this template into the user's own project
+by following the checklist in its `SKILL.md`; it extends
+`setup-matt-pocock-skills`.
 
 Apply the `ponytail` skill to every code change. Use `modern-web-guidance`
 before writing HTML, CSS or client-side JS.
