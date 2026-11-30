@@ -48,7 +48,7 @@
     "@types/node": "^26.6.11",
     "@types/react": "catalog:",
     "@types/react-dom": "19.3.0",
-    "@vitest/coverage-v8": "5.1.0",
+    "@vitest/coverage-v8": "5.1.1",
     "archunit": "^2.5.4",
     "badge-maker": "^6.0.0",
     "drizzle-kit": "^0.31.11",
