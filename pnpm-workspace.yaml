@@ -8,8 +8,9 @@ allowBuilds:
   unrs-resolver: true
 catalog:
   "@testing-library/react": ^16.3.3
-  "@types/react": 19.3.0
-  typescript: npm:typescript@~6.0.3
+  "@types/react": 19.3.3
+  typescript: npm:typescript@~7.0.2
+  typescript-api: npm:typescript@~6.0.3
   vite-plus: 1.6.0
 overrides:
   vite@*: "npm:@voidzero-dev/vite-plus-core@1.6.0"
